@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "hidratacion:block/purificadora"
+    },
+    "facing=east": {
+      "model": "hidratacion:block/purificadora",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "hidratacion:block/purificadora",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "hidratacion:block/purificadora",
+      "y": 270
+    }
+  }
+}

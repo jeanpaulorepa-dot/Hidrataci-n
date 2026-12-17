@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="hidratacion"
+version="1.0.0"
+displayName="Hidratacion - Sed y Agua Purificada"
+description="Barra de sed, agua purificada, cantimploras por niveles, maquina purificadora y bebidas como botin."
+authors="Fan mod"
+
+[[dependencies.hidratacion]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.hidratacion]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"

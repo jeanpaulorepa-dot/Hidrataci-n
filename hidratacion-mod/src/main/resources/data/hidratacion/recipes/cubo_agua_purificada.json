@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "minecraft:water_bucket"
+  },
+  "result": "hidratacion:cubo_agua_purificada",
+  "experience": 0.3,
+  "cookingtime": 200
+}

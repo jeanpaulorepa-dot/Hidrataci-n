@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "hidratacion:block/purificadora_top",
+    "front": "hidratacion:block/purificadora_front",
+    "side": "hidratacion:block/purificadora_side",
+    "bottom": "hidratacion:block/purificadora_bottom"
+  }
+}
